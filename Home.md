@@ -9,7 +9,7 @@ It’s important to note that the initial scope of this project is not to serve 
 
 ### branch.toml
 This file specifies certain configuration for the javac command. Here is an example:
-
+```toml
 [project]
 name = "My Project"
 mainClass = "Main"
@@ -21,4 +21,5 @@ outDir = "build"
 [package]
 jarName = "app"
 executable = true
+```
 As you can tell, simplicity is the primary goal for this project. It may seem unnatural at first, but it will be more powerful as other features are added.
