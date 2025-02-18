@@ -1,4 +1,4 @@
-## Brancher API
+## Burn API
 
 ## Java programming language compiler framework.
 
@@ -8,7 +8,7 @@ This project will use the java compiler framework to compile source files, manag
 
 ## Module Integration
 
-One of the Brancher project's goals is to have seamless integration into the JDK java 9 module system. I wanted this because I think modules are pain point for a lot of new developers. Have a module-first mindset makes the project easy for beginners to pick up as their introductory build system. While the project is still in it's infancy, there are is a great deal of development toward a module-first design. The `branch.toml` file contains properties and configuration for module management.
+One of the Burn project's goals is to have seamless integration into the JDK java 9 module system. I wanted this because I think modules are pain point for a lot of new developers. Have a module-first mindset makes the project easy for beginners to pick up as their introductory build system. While the project is still in it's infancy, there are is a great deal of development toward a module-first design. The `branch.toml` file contains properties and configuration for module management.
 
 ### Configuring modules
 
