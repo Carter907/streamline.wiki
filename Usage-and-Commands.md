@@ -1,6 +1,4 @@
-### Usage
-
-**Project Commands**
+### Project Commands
 > Project Commands require the `branch.toml` file.
 
 | command | purpose |
@@ -10,7 +8,7 @@
 | **archive** | Packages your main module to a modular executable jar file |
 | **clean**   | Removes the directory specified by `outDir` |
 
-**Free Commands**
+### Free Commands
 > Free commands are commands that can run without the `branch.toml` file.
 
 | command | purpose |
