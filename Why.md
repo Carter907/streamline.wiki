@@ -1,4 +1,4 @@
-Here’s a condensed version of the issues facing current Java build tools:
+The issues facing current Java build tools:
 
 1. **No Official Build System**: Java (OpenJDK) lacks an official build system, leading to fragmented, opinionated, and unversioned tools and learning materials, which complicates onboarding for beginners.
 
