@@ -13,5 +13,3 @@ The issues facing current Java build tools:
 6. **Maven Usability Challenges**: Maven’s reactor model and partial rebuild commands (`-pl`, `-rf`) are cumbersome, though improvements are expected in Maven 4 with features like consumer-producer support.
 
 7. **Gradle Fragmentation**: Gradle’s dual support for Groovy and Kotlin DSLs creates fragmentation, with Kotlin DSL limiting IDE options (primarily IntelliJ) and adding complexity for beginners.
-
-While Maven and Gradle can address issues 2-6 (e.g., daemons improving speed), the lack of an official build system (issue 1) remains the core challenge.
