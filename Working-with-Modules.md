@@ -18,4 +18,19 @@ mainModule="client"
 ```
 At the very basic level, modules are configured through settings in the `branch.toml` file. You can set the module source path, which allows you to specify where modules are located prior to compilation. 
 
-The module path is used to locate modules at runtime or to package into an executable jar file.
+### Executing a Modular Jar with Dependencies
+
+You should first build your project
+```
+brn build
+```
+Next, you should package your project into a modular jar
+```
+brn archive
+```
+
+When packaging your project into a modular jar, you can run the jar using the following command
+
+```
+java -p "[path to dependency modules]:[path to executable modular jar]" -m [module name]
+```
