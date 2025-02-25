@@ -1,19 +1,18 @@
 ### Usage
 
 **Project Commands**
-> require the branch.toml file in the same directory.
+> Project Commands require the `branch.toml` file.
 
-#### run
-This command runs your project using the `mainClass` property under `project` as the entry point to your program.
-
-#### build
-Compiles your source files to byte-code and outputs them to the `outDir` directory.
-
-#### archive
-Packages your program into an executable jar file so for easy distribution of your code.
+| command | purpose |
+| ------- | ------- |
+| **build**   | Compiles the main module of your project |
+| **run**     | Runs the compiled main module |
+| **archive** | Packages your main module to a modular executable jar file |
+| **clean**   | Removes the directory specified by `outDir` |
 
 **Free Commands**
-> used without needing the branch.toml file.
+> Free commands are commands that can run without the `branch.toml` file.
 
-#### init
-Create a new project with a branch.toml file at the root -- prompts for the name of the project.
+| command | purpose |
+| ------- | ------- |
+| **init**    | Initializes a new project |
