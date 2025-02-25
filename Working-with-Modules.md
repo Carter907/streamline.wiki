@@ -32,5 +32,5 @@ brn archive
 When packaging your project into a modular jar, you can run the jar using the following command
 
 ```
-java -p "[path to dependency modules]:[path to executable modular jar]" -m [module name]
+java -p [path to dependency modules]:[path to executable modular jar] -m [module name]
 ```
