@@ -1,3 +1,3 @@
-## Welcome to the Burner Wiki.
+## Welcome to the Streamline Wiki.
 
-We are going to redo java project management from the ground up. No more project headaches with Maven and Gradle. One big goal I have for Burner is that anyone can start using it and not have to worry about what's happening behind the curtains. Beginners can understand exactly how Java projects work easily with very few headaches. Simplicity will be a selling point for sure.
+We are going to redo java project management from the ground up. No more project headaches with Maven and Gradle. One big goal I have for Streamline is that anyone can start using it and not have to worry about what's happening behind the curtains. Beginners can understand exactly how Java projects work easily with very few headaches. Simplicity will be a selling point for sure.
