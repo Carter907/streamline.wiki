@@ -8,3 +8,22 @@ If you're considering contributing to the project, then that's great. There are 
 
 ### Commit Messages
 - commit messages in this repository will follow the [conventional commits specification](https://www.conventionalcommits.org/en/v1.0.0/)
+
+Here is the commit types for this repository:
+
+| type      | purpose                                     |
+| --------- | ------------------------------------------- |
+| feat      | a new feature was added                     |
+| fix       | a bug fix or patch                          |
+| style     | changed the style of the code               |
+| chore     | a basic task that most be done iteratively  |
+| docfix    | documentation refactor/correction           |
+| docadd    | documentation addition                      |
+| docrm     | documentation removal                       |
+| deploy    | deployment configuration                    |
+| config    | general project configuration               |
+| comment   | comments added to code                      |
+| refractor | reworked certain parts of code              |
+| redesign  | reworked the inherent design of the project |
+| testadd   | added tests                                 |
+| testfix   | corrected tests                             |
