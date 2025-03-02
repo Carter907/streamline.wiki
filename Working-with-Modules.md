@@ -1,7 +1,7 @@
 
 ## Module Integration
 
-One of the Burner's goals is to have seamless integration into the Java Platform Module System (JPMS) by [Project Jigsaw](https://openjdk.org/projects/jigsaw/). I chose this because many current java build tools do not integrate well with JPMS, so starting with modules in mind from the ground up will provide a novel Java development experience. Have a module-first mindset makes the project easy for beginners to pick up as their introductory build system. While the project is still in it's infancy, there are is a great deal of development toward a module-first design. The `branch.toml` file contains properties and configuration for module management.
+One of the Streamline's goals is to have seamless integration into the Java Platform Module System (JPMS) by [Project Jigsaw](https://openjdk.org/projects/jigsaw/). I chose this because many current java build tools do not integrate well with JPMS, so starting with modules in mind from the ground up will provide a novel Java development experience. Have a module-first mindset makes the project easy for beginners to pick up as their introductory build system. While the project is still in it's infancy, there are is a great deal of development toward a module-first design. The `branch.toml` file contains properties and configuration for module management.
 
 If you are unsure about how to use Java modules in your project, I recommend checking out [this tutorial](https://openjdk.org/projects/jigsaw/quick-start)
 
