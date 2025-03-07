@@ -16,7 +16,7 @@ Here is the commit types for this repository:
 | feat      | a new feature was added                     |
 | fix       | a bug fix or patch                          |
 | style     | changed the style of the code               |
-| rename    | change the name of an object                |
+| rename    | change the name of an object or entity      |
 | chore     | a basic task that most be done iteratively  |
 | docfix    | documentation refactor/correction           |
 | docadd    | documentation addition                      |
