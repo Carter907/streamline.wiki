@@ -15,7 +15,7 @@ Here is the commit types for this repository:
 | --------- | ------------------------------------------- |
 | feat      | a new feature was added                     |
 | fix       | a bug fix or patch                          |
-| style     | changed the style of the code               |
+| style     | change the style of the code                |
 | rename    | change the name of an object or entity      |
 | chore     | a basic task that most be done iteratively  |
 | docfix    | documentation refactor/correction           |
@@ -24,7 +24,7 @@ Here is the commit types for this repository:
 | deploy    | deployment configuration                    |
 | config    | general project configuration               |
 | comment   | comments added to code                      |
-| refractor | reworked certain parts of code              |
-| redesign  | reworked the inherent design of the project |
-| testadd   | added tests                                 |
-| testfix   | corrected tests                             |
+| refractor | rework certain parts of code                |
+| redesign  | rework the inherent design of the project   |
+| testadd   | add tests                                   |
+| testfix   | correct tests                               |
